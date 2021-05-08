@@ -1,3 +1,11 @@
 ## Welcome to the Linux-Surface-Wizard wiki!
 
-This page exists as an extension to the goal of helping users have a more friendly first impressions to Linux on their Surface device. Here I will be mirroring or linking directly to solutions of commonly asked problems.
+This page exists as an extension to the goal of helping users have a more friendly first impressions to Linux on their Surface device. Here I will be mirroring or linking directly to solutions of commonly asked problems, or generally helpful forums and guides.
+
+[How to solve WiFi issues](https://github.com/SlippingGitty/Linux-Surface-Wizard/wiki/Solving-WiFi-issues)
+
+[Linux-Surface - Supported Devices and Features](https://github.com/linux-surface/linux-surface/wiki/Supported-Devices-and-Features#feature-matrix)
+
+[Distrochooser - What distribution should I choose?](https://distrochooser.de/en/)
+
+[/r/SurfaceLinux subreddit](https://www.reddit.com/r/SurfaceLinux/)
