@@ -6,6 +6,8 @@ This page exists as an extension to the goal of helping users have a more friend
 
 [Linux-Surface - Supported Devices and Features](https://github.com/linux-surface/linux-surface/wiki/Supported-Devices-and-Features#feature-matrix)
 
+[Showing GRUB - Why aren't the modules loading?](https://github.com/SlippingGitty/Linux-Surface-Wizard#why-arent-the-modules-loading)
+
 [Distrochooser - What distribution should I choose?](https://distrochooser.de/en/)
 
 [/r/SurfaceLinux subreddit](https://www.reddit.com/r/SurfaceLinux/)
