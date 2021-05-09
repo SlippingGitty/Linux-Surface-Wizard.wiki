@@ -1,6 +1,7 @@
 ## Welcome to the Linux-Surface-Wizard wiki!
 
-This page exists as an extension to the goal of helping users have a more friendly first impressions to Linux on their Surface device. Here I will be mirroring or linking directly to solutions of commonly asked problems, or generally helpful forums and guides.
+This page exists as an extension to the goal of helping users with having a more friendly first impressions to Linux on their Surface device. 
+Here, you will find mirrors or direct links to solutions of commonly asked questions, problems, or generally helpful forums and guides.
 
 [How to solve WiFi issues](https://github.com/SlippingGitty/Linux-Surface-Wizard/wiki/Solving-WiFi-issues)
 
