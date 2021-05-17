@@ -1,9 +1,11 @@
 The advice outlined here is a mirror of a post from the SurfaceLinux subreddit. https://www.reddit.com/r/SurfaceLinux/comments/9t53gq/wifi_fixed_on_surface_go_ubuntu_1810/
 
+**Also note:** there is a [bash script by trailrunner-eddy](https://github.com/trailrunner-eddy/surfaceGo-wifi) for this method as well.
+
 This works on pretty much all Surface devices and all distributions. 
 ___
 
-Step 1) Download the board.bin file from here: http://www.killernetworking.com/support/K1535_Debian/board.bin 
+Step 1) Download the board.bin file from here: https://github.com/trailrunner-eddy/surfaceGo-wifi/blob/master/board.bin?raw=true
 * Save this file in your Downloads folder
 
 ##### If you can't get internet working at all and therefore are unable to download the board.bin file, you can simply use another computer, download it, throw it onto a storage medium, and then copy it to your Downloads folder on your Surface device. Then you can proceed past step 1.
