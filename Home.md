@@ -5,6 +5,8 @@ Here, you will find mirrors or direct links to solutions of commonly asked quest
 
 * [How to solve WiFi issues](https://github.com/SlippingGitty/Linux-Surface-Wizard/wiki/Solving-WiFi-issues)
 
+* [Higher quality audio on Linux - PulseAudio](https://www.reddit.com/r/SurfaceLinux/comments/6rzdaz/surface_pro_3_gnome_1704_and_worse_sound_quality/)
+
 * [Linux-Surface - Supported Devices and Features](https://github.com/linux-surface/linux-surface/wiki/Supported-Devices-and-Features#feature-matrix)
 
 * [The Surface Dock and External Monitors](https://github.com/SlippingGitty/Linux-Surface-Wizard/wiki/The-Surface-Dock-and-External-Monitors)
