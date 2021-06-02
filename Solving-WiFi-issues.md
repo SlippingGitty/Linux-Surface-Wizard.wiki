@@ -1,11 +1,19 @@
-The advice outlined here is a mirror of a post from the SurfaceLinux subreddit. https://www.reddit.com/r/SurfaceLinux/comments/9t53gq/wifi_fixed_on_surface_go_ubuntu_1810/
+The following advice is extracted from these sources:
 
-**Also note:** there is a [bash script by trailrunner-eddy](https://github.com/trailrunner-eddy/surfaceGo-wifi) for this method as well.
+* https://www.reddit.com/r/SurfaceLinux/comments/9t53gq/wifi_fixed_on_surface_go_ubuntu_1810/
+* https://github.com/linux-surface/ath10k-firmware-override
 
-This works on pretty much all Surface devices and all distributions. 
 ___
 
-Step 1) Download the board.bin file from here: https://github.com/trailrunner-eddy/surfaceGo-wifi/blob/master/board.bin?raw=true
+## Method 1: fixing it by installing a package:
+
+In the Linux-Surface repository, install the package `surface-ath10k-firmware-override`. 
+
+Find more information about this package [here](https://github.com/linux-surface/ath10k-firmware-override).
+
+## Method 2: fixing it manually:
+
+Step 1) Download the board.bin file from here: https://github.com/linux-surface/ath10k-firmware-override/blob/main/board.bin?raw=true
 * Save this file in your Downloads folder
 
 ##### If you can't get internet working at all and therefore are unable to download the board.bin file, you can simply use another computer, download it, throw it onto a storage medium, and then copy it to your Downloads folder on your Surface device. Then you can proceed past step 1.
